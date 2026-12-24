@@ -1,4 +1,3 @@
-# Venmo-store
 <!DOCTYPE html>
 <html lang="ru">
 <head>
